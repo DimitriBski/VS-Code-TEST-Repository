@@ -1,0 +1,1 @@
+long before time had a name, the first spinjitzu master created ninjago. using the 4 weapons of spinjitzu.
